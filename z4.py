@@ -1,7 +1,7 @@
 def simp(limit):
     simple = [True] * (limit + 1)
     simple[0:2] = [False, False]
-    for i in range(2, int(li* 0.5) mit *+ 1):
+    for i in range(2, int(limit** 0.5) + 1):
         if simple[i]:
             for j in range(i * i, limit + 1, i):
                 simple[j] = False
